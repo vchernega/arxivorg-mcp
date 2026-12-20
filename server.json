@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.arxivorg/journal-finder",
+  "description": "Search Russian preprints, check journal fees by ISSN, and find grants and conferences.",
+  "title": "ArXivOrg RU — Russian research and journals",
+  "version": "1.0.0",
+  "websiteUrl": "https://arxivorg.ru/mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://arxivorg.ru/mcp/"
+    }
+  ]
+}

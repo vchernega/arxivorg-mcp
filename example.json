@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "compare_journals",
+    "arguments": {
+      "first": "2053-1583",
+      "second": "2329-7670"
+    }
+  }
+}
