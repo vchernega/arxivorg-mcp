@@ -3,12 +3,16 @@
   "name": "ru.arxivorg/journal-finder",
   "description": "Search Russian preprints, check journal fees by ISSN, and find grants and conferences.",
   "title": "ArXivOrg RU — Russian research and journals",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://arxivorg.ru/mcp/",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://arxivorg.ru/mcp/"
     }
-  ]
+  ],
+  "repository": {
+    "url": "https://github.com/vchernega/arxivorg-mcp",
+    "source": "github"
+  }
 }
