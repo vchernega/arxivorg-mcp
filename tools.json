@@ -248,7 +248,11 @@
             "type": "string",
             "minLength": 1,
             "maxLength": 45,
-            "description": "Идентификатор из list_article_collections"
+            "description": "Скопируйте поле slug из list_article_collections, например kvantovaya-fizika. Не передавайте заголовок или URL.",
+            "pattern": "^[A-Za-z-]{1,45}$",
+            "examples": [
+              "kvantovaya-fizika"
+            ]
           },
           "query": {
             "type": "string",
@@ -289,9 +293,12 @@
         "properties": {
           "query": {
             "type": "string",
-            "minLength": 1,
+            "minLength": 2,
             "maxLength": 90,
-            "description": "Фрагмент названия, темы или ключевое слово"
+            "description": "Фрагмент заголовка от 2 символов. Буквы, цифры, пробелы и знаки . , : + ( ) -",
+            "examples": [
+              "quantum physics"
+            ]
           }
         },
         "required": [
