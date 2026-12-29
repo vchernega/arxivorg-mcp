@@ -1,5 +1,7 @@
 # Russian Journal Finder · arxivorg.ru
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vchernega-arxivorg-mcp-dd6ee8a4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vchernega-arxivorg-mcp-dd6ee8a4)
+
 Independent Russian journal and research search at arxivorg.ru. Unaffiliated with arXiv.org or Cornell University.
 
 [Website and connection guide](https://arxivorg.ru/mcp/) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/ru.arxivorg%2Fjournal-finder/versions/latest) · [Input schemas](tools.json)
